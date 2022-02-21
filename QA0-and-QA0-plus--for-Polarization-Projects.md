@@ -10,6 +10,8 @@ This Wiki page describes manual procedures of QA0 and QA0+ for polarization proj
 * QA0+ : quality assurance of a polarization session using real visibilities in ASDMBinary files. The processes covers not only the range of U cos 2ψ - Q sin 2ψ but also XY phase in bandpass, Stokes measurements of the polarization calibrator, measurements of D-term spectra, and time stability of the XY phase. Thus, QA0+ is more realistic than QA0 but it takes longer time to process (typically a few hours).
 
 ## QA0
+* You have a series of ExecBlock UIDs of the session.
+* Prepare a script 
 
 ## QA0+
 
