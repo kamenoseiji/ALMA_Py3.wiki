@@ -53,7 +53,8 @@ The script exports scans with 'CALIBRATE_POLARIZATION' intent, covert to measure
 The results of QA0+ is stored in the session name directory under the working directory. And it also upload the results onto [http://www.alma.cl/~skameno/POL/](http://www.alma.cl/~skameno/POL/).
 Then, check the plots in Session/PDF/ directory:
 * Gain plot (e.g. [Xf60928_4a9f/PDF/GA_Xf60928_4a9f-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/GA_Xf60928_4a9f-SPW0.pdf)) : antenna-based gain solutions toward the polarization calibrator. Check that all antennas show sufficiently high SNR in amplitude and good phase stability. If you find affected antennas (e.g. gain too low, phase too unstable), please flag them out and retry.
-![XY - PA plot](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/Xf60928.Band6.QUXY.png)
+![Gain amplitude plot](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-1.png)
+![Gain phase plot](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-2.png)
 * QUXY plot (e.g. [Xf60928_4a9f/PDF/Xf60928_4a9f-SPW0-DA57-QUXY.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/Xf60928_4a9f-SPW0-DA57-QUXY.pdf)) : similar to the plot in QA0 but this plot uses the real observed data.
 * XY plot (e.g. [Xf60928_4a9f/PDF/XY_Xf60928_4a9f-REFDA57-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/XY_Xf60928_4a9f-REFDA57-SPW0.pdf)) : XY* cross correlation as a function of U cos 2ψ - Q sin 2ψ. Check the determinant of the intercept.
 * D-term spectra (e.g. [Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf)) : check the D-term spectra are well determined. Real and imaginary parts of the D-term spectra should be settled within -0.1 - 0.1.
