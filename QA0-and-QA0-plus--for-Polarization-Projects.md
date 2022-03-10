@@ -42,7 +42,7 @@ The script also generates a PNG file to plot the XY correlation as a function of
 ![XY - PA plot](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/Xf60928.Band6.QUXY.png)
 
 ## QA0+
-* All ExecBlocks in the session have been properly stored in the archive.
+* All ExecBlocks in the session have been properly stored in the archive. The script attempts download ASDMbinaries of the ExecBlocks.
 * Use the same text file that lists session name and ExecBlock UIDs (e.g. [SessionList](https://raw.githubusercontent.com/kamenoseiji/ALMA_Py3/main/Examples/SessionList) ).
 * Copy the script [PolQA0+.py](https://raw.githubusercontent.com/kamenoseiji/ALMA_Py3/main/Examples/PolQA0+.py) onto the working directory where you can export ASDMs.
 * Edit PolQA0+.py if necessary (e.g. antFlag to list the antenna name to flag out).
