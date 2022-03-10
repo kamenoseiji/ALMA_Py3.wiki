@@ -61,7 +61,7 @@ Then, check the plots in Session/PDF/ directory:
 * XY plot (e.g. [Xf60928_4a9f/PDF/XY_Xf60928_4a9f-REFDA57-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/XY_Xf60928_4a9f-REFDA57-SPW0.pdf)) : XY* cross correlation as a function of U cos 2ψ - Q sin 2ψ. Check the determinant of the intercept.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/XY_Xf60928_4a9f-REFDA57-SPW0-1.png" alt="XY-U cos 2ψ - Q sin 2ψ" width="480">
 
-* D-term spectra (e.g. [Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf)) : check the D-term spectra are well determined. Real and imaginary parts of the D-term spectra should be settled within -0.1 - 0.1.
+* D-term spectra (e.g. [Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf)) : check the D-term spectra are well determined. Real and imaginary parts of the D-term spectra should be settled in ±0.1.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/D_Xf60928_4a9f-REFDA57-Dspec-01.png" alt="Dterm spectra" width="480">
 
 * XY phase (e.g. [Xf60928_4a9f/PDF/XYP_Xf60928_4a9f-SPW0-DA57.XYC.npy.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/XYP_Xf60928_4a9f-SPW0-DA57.XYC.npy.pdf)) : the XY phase should be determined and the residuals should be around 0. Presence of some scans with high phase scatter does not matter.
