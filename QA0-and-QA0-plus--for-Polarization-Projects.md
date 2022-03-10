@@ -53,7 +53,7 @@ The script exports scans with 'CALIBRATE_POLARIZATION' intent, covert to measure
 The results of QA0+ is stored in the session name directory under the working directory. And it also upload the results onto [http://www.alma.cl/~skameno/POL/](http://www.alma.cl/~skameno/POL/).
 Then, check the plots in Session/PDF/ directory:
 * Gain plot (e.g. [Xf60928_4a9f/PDF/GA_Xf60928_4a9f-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/GA_Xf60928_4a9f-SPW0.pdf)) : antenna-based gain solutions toward the polarization calibrator. Check that all antennas show sufficiently high SNR in amplitude and good phase stability. If you find affected antennas (e.g. gain too low, phase too unstable), please flag them out and retry.
-<img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-1.png" alt="Gain Amplitude" width="480"><img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-2.png" alt="Gain Phase" width="480">
+<img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-1.png" alt="Gain Amplitude" width="360"><img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-2.png" alt="Gain Phase" width="360">
 
 * Cross correlation - PA plot (e.g. [Xf60928_4a9f/PDF/Xf60928_4a9f-SPW0-DA57-QUXY.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/Xf60928_4a9f-SPW0-DA57-QUXY.pdf)) : similar to the plot in QA0 but this plot uses the real observed data.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/Xf60928_4a9f-SPW0-DA57-QUXY-1.png" alt="XY-PA" width="480">
