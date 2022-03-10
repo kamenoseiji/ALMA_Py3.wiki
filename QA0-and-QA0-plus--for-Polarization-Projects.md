@@ -66,7 +66,7 @@ Then, check the plots in Session/PDF/ directory:
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/D_Xf60928_4a9f-REFDA57-Dspec-01.png" alt="Dterm spectra" width="480">
 
 * XY phase (e.g. [Xf60928_4a9f/PDF/XYP_Xf60928_4a9f-SPW0-DA57.XYC.npy.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/XYP_Xf60928_4a9f-SPW0-DA57.XYC.npy.pdf)) : the XY phase should be determined and the residuals should be around 0. Presence of some scans with high phase scatter does not matter.
-<img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/XY_Xf60928_4a9f-REFDA57-SPW0-1.png" alt="XY phase" width="480">
+<img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/XYP_Xf60928_4a9f-SPW0-DA57.XYC-1.png" alt="XY phase" width="480">
 
 * Stokes parameters of the calibrator (e.g. [Xf60928_4a9f/PDF/SP_Xf60928_4a9f-REFDA57-J1751+0939-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/SP_Xf60928_4a9f-REFDA57-J1751+0939-SPW0.pdf)) : Stokes spectra of the polarization calibrator should be determined.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/SP_Xf60928_4a9f-REFDA57-J1751+0939-SPW0-1.png" alt="Stokes spectra" width="480">
