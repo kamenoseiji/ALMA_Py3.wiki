@@ -42,4 +42,12 @@ The script also generates a PNG file to plot the XY correlation as a function of
 ![XY - PA plot](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/Xf60928.Band6.QUXY.png)
 
 ## QA0+
+* All ExecBlocks in the session have been properly stored in the archive.
+* Use the same text file that lists session name and ExecBlock UIDs (e.g. [SessionList](https://raw.githubusercontent.com/kamenoseiji/ALMA_Py3/main/Examples/SessionList) ).
+* Copy the script [PolQA0+.py](https://raw.githubusercontent.com/kamenoseiji/ALMA_Py3/main/Examples/PolQA0+.py) onto the working directory where you can export ASDMs.
+* If ASDM metadata exists in the working directory, delete them.
+* Execute `casa -c PolQA0+.py`
+
+The script exports scans with 'CALIBRATE_POLARIZATION' intent, covert to measurement sets, split to save FULL_RES spectral windows, and concatenate into a single MS. Then, it proceeds bandpass calibration, phase calibration, polarimetry of the calibrator, XY-phase determination, and D-term correction.
+The results of QA0+ is stored in the session name directory under the working directory. And it also upload the results onto [http://www.alma.cl/~skameno/POL/](http://www.alma.cl/~skameno/POL/).
 
