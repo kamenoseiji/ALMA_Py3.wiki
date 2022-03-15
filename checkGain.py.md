@@ -13,6 +13,7 @@ Prepare a running script (e.g. checkGainExec.py) that describes for example:
     exec(open(SCR_DIR + 'checkGain.py').read())
 
 then, run casa -c checkGainExec.py
+Note that reference antenna is automatically selected if omitted. You can specify as refant = 'CM02'.
 
 # Outputs
 * Gain plots (amplitude and phase) in [PDF](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_uid___A002_Xf624a9_X582-SPW16.pdf).
