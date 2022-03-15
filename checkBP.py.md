@@ -2,18 +2,15 @@
 Produce antenna-based complex bandpass table.
 
 # Usage
-Prepare a running script (e.g. checkBPexec.py). For a polarization MS, set BPscan obtained by [checkPolCalScans.py](https://github.com/kamenoseiji/ALMA_SV/wiki/checkPolCalScans.py).
+Prepare a running script (e.g. checkBPexec.py).
 
-    SCR_DIR = '/users/skameno/ALMA_SV/'  # Path to the directory where you deployed git clone
+    SCR_DIR = '/users/skameno/ALMA_Py3/'  # Path to the directory where you deployed git clone
     wd = './'
-    DELAYCAL = False
-    BPPLOT   = True
-    antFlag  = ['DA42']
-    PLOTFMT  = 'pdf'
+    BPPLOT   = True            # to generate a PDF file
+    antFlag  = ['DA42']        # specify bad antenna name to flag out
     polName = ['XX', 'YY']     # for full-polarization EB, describe ['XX', 'XY', 'YX', 'YY']
-    #---- DelayCal Scan
-    spwList  = [5, 7, 9, 11]
-    BPscan = 3
+    spwList  = [5, 7, 9, 11]   # List SPWs 
+    BPscan = 3                 # Scan number
     prefix = 'uid___A002_Xdf15dc_X307'
     execfile(SCR_DIR + 'checkBP.py')
 
