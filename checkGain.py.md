@@ -15,5 +15,5 @@ Prepare a running script (e.g. checkGainExec.py) that describes for example:
 then, run casa -c checkGainExec.py
 
 # Outputs
-* PDF (e.g. [GA_BB1-SPW0.GA.npy.pdf](https://github.com/kamenoseiji/ALMA_SV/wiki/Xc20718_X3af7/PDF/GA_BB1-SPW0.GA.npy.pdf) )
-* npy (Gain table)
+* Gain plots (amplitude and phase)
+![Amplitude](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_uid___A002_Xf624a9_X582-SPW16-1.png) ![Phase](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_uid___A002_Xf624a9_X582-SPW16-2.png)
