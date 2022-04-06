@@ -1,0 +1,2 @@
+ALMA_Py3 is a python script repository for visualization and calibration of ALMA data for the purpose of diagnostics. The python scripts works on CASA version 6 or higher, with Python 3 language. See [Usage of scripts in ALMA_Py3](https://github.com/kamenoseiji/ALMA_Py3/wiki/Usage-of-scripts-in-ALMA_Py3) how to use.
+For CASA version 5 or earlier with Python 2, use [ALMA_SV](https://github.com/kamenoseiji/ALMA_SV) repository.
