@@ -12,7 +12,7 @@ Prepare a running script (e.g. checkBPexec.py).
     spwList  = [5, 7, 9, 11]   # List SPWs 
     BPscan = 3                 # Scan number
     prefix = 'uid___A002_Xdf15dc_X307'
-    execfile(SCR_DIR + 'checkBP.py')
+    exec(open(SCR_DIR + 'checkBP.py').read())
 
 then, run with a command:
 
