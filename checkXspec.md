@@ -4,7 +4,7 @@ Produce cross power spectra (amplitude and phase as functions of frequency) in a
 # Usage
 Prepare a running script (e.g. checkXspecExec.py) that describes for example:
 
-    SCR_DIR = '/home/skameno/ALMA_SV/'   # Path to the directory where you deployed git clone
+    SCR_DIR = '/home/skameno/ALMA_Py3/'   # Path to the directory where you deployed git clone
     wd = './'                            # Path where the MS file exists
     startTime = '2018-11-13T00:07:14'    # if omitted, start time is set to the beginning of the scan
     integTime = 20                       # in [sec]. if omitted, whole scan will be integrated
