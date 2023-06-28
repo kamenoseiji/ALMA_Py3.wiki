@@ -2,7 +2,7 @@
 Polarization Calibrator QuerySelecting calibrators for best polarization accuracy
 
 # Code
-https://github.com/kamenoseiji/ALMA_SV/blob/master/polCalQuery.R
+https://github.com/kamenoseiji/ALMA_Py3/blob/main/polCalQuery.R
 
 # Usage
 Rscript polCalQury.R -s[startTime] -d[duration] -b[band] -t[thresh] -#[frequency] -L[load]
