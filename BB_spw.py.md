@@ -1,5 +1,5 @@
 # Feature
-Plot power measurements of a specified SQLD or channel-averaged SPW for specified scat, a specified antenna.
+Plot power measurements of SPW list (SQLD and channel-averaged SPWs) for specified scan, a specified antenna.
 
 # Usage
 ```
