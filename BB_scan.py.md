@@ -3,7 +3,7 @@ Plot power measurements of all scans of specified SQLD or channel-averaged SPW, 
 
 # Usage
 ```
-casa -c ~/ALMA_Py3/BB_spw.py -u [ExecBlock UID] -a [antenna name] -s [spw ID] -c [scan List]
+casa -c ~/ALMA_Py3/BB_scan.py -u [ExecBlock UID] -a [antenna name] -s [spw ID] -c [scan List]
 
 Options: 
     -h, --help    show this help
