@@ -5,7 +5,7 @@ Polarization Calibrator QuerySelecting calibrators for best polarization accurac
 https://github.com/kamenoseiji/ALMA_Py3/blob/main/polCalQuery.R
 
 # Usage
-Rscript polCalQury.R -s[startTime] -r[RA] -d[duration] -b[band] -t[thresh] -#[frequency] -L[load]
+Rscript polCalQuery.R -s[startTime] -r[RA] -d[duration] -b[band] -t[thresh] -#[frequency] -L[load]
 
     -s[startTime] : Execution start time in ISO8601 (e.g., -s2021-03-15T23:32:00), default=now
     -r[RA]        : Target source Right Ascension (e.g. -r12.5 for RA=12h30m), default=LST at the center of execution
