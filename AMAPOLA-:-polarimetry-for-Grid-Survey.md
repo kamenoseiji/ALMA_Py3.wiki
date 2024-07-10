@@ -7,7 +7,7 @@ On the other hand, polarization calibration for Grid Survey executions, includin
 
 # 2. Methods
 ## 2.1 Gain calibration
-Interferometric gain calibration process involves characterization of bandpass, amplitude, and phase in antenna-base and application them to acquired visibilities. The relation between 
+Interferometric gain calibration process involves characterization of bandpass, amplitude, and phase in antenna-base and application them to acquired visibilities. See also [GainCalibration.pdf](https://github.com/user-attachments/files/16168517/GainCalibration.pdf) for detail. The relation between 
 
 ```math
 \hat{\cal V}_k(\nu, t) = \boldsymbol{G}_j(\nu, t) \boldsymbol{G}^*_i(\nu, t) S_k(\nu, u, v),
