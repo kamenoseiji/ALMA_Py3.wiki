@@ -16,9 +16,11 @@ where $\hat{\cal V}_k$ is the acquired visibility at the frequency, $\nu$ and ti
 Practical gain calibration assumes that $\boldsymbol{G}(\nu, t)$ can be separated into the bandpass $\boldsymbol{B}(\nu)$ and gain \boldsymbol{g}(t) as $\boldsymbol{G}(\nu, t) = \boldsymbol{B}(\nu) \boldsymbol{g}(t)$.
 
 ### 2.1.1 Bandpass Calibration
-$\boldsymbol{B}(\nu)$ can be obtained by observing a bandpass calibrator, 
+$\boldsymbol{B}(\nu)$ can be obtained by observing a bandpass calibrator, which is an unresolved continuum source with a strong flux density. For later polarization calibration, a bandpass calibrator is required to deliver a sufficiently high signal-to-noise ratio (SNR) in cross-polarization visibilities. Therefore, highly polarized sources are desired.
+Since a Grid Survey execution consists of short scans toward multiple sources, AMAPOLA averages bandpass solutions obtained in multiple scans to enhance SNR.
 
 ### 2.1.2 Gain phase Calibration
+AMAPOLA applies self-calibration with a point-source model to obtain antenna-based gain solutions. Bandpass table will be applied before self-calibration to align visibility phases in all spectral windows (SPWs) and two polarizations.
 
 ### 2.1.3 Gain amplitude Calibration
 
