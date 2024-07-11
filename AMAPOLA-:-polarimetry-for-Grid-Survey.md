@@ -25,7 +25,8 @@ AMAPOLA applies self-calibration with a point-source model to obtain antenna-bas
 ### 2.1.3 Gain amplitude Calibration
 
 ## 2.2 Polarization Calibration Process
-See also [the poster in the ALMA 10-years conference](https://zenodo.org/records/10245760).
+See also [the poster in the ALMA 10-years conference](https://zenodo.org/records/10245760), and the slides 
+[PolCalibration.pdf](https://github.com/user-attachments/files/16175719/PolCalibration.pdf) for more detail.
 After bandpass calibration, phase calibration, and flux calibration using parallel-hand visibilities, a polarization calibration process consists of 
 1. XY phase calibration
 2. D-term calibration
