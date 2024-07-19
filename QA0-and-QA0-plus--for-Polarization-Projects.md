@@ -62,13 +62,13 @@ Then, check the plots in Session/PDF/ directory:
 * Cross correlation - PA plot (e.g. [2023.1.01268.S_X10eb7e9_Xb120-SPW1-CM02-QUXY.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/2023.1.01268.S_X10eb7e9_Xb120-SPW1-CM02-QUXY.pdf)) : similar to the plot in QA0 but this plot uses the real observed data.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/Xf60928_4a9f-SPW0-DA57-QUXY-1.png" alt="XY-PA" width="480">
 
-* XY plot (e.g. [Xf60928_4a9f/PDF/XY_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-SPW1.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/XY_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-SPW1.pdf)) : XY* cross correlation as a function of U cos 2ψ - Q sin 2ψ. Check the determinant of the intercept.
+* XY plot (e.g. [XY_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-SPW1.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/XY_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-SPW1.pdf)) : XY* cross correlation as a function of U cos 2ψ - Q sin 2ψ. Check the determinant of the intercept.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/XY_Xf60928_4a9f-REFDA57-SPW0-1.png" alt="XY-U cos 2ψ - Q sin 2ψ" width="480">
 
-* D-term spectra (e.g. [Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf)) : check the D-term spectra are well determined. Real and imaginary parts of the D-term spectra should be settled in ±0.1.
+* D-term spectra (e.g. [D_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-Dspec.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/D_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-Dspec.pdf)) : check the D-term spectra are well determined. Real and imaginary parts of the D-term spectra should be settled in ±0.1.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/D_Xf60928_4a9f-REFDA57-Dspec-01.png" alt="Dterm spectra" width="480">
 
-* XY phase (e.g. [D_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-Dspec.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/D_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-Dspec.pdf)) : the XY phase should be determined and the residuals should be around 0. Presence of some scans with high phase scatter does not matter.
+* XY phase (e.g. [XYP_2023.1.01268.S_X10eb7e9_Xb120-SPW1-CM02.XYC.npy.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/XYP_2023.1.01268.S_X10eb7e9_Xb120-SPW1-CM02.XYC.npy.pdf)) : the XY phase should be determined and the residuals should be around 0. Presence of some scans with high phase scatter does not matter.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/XYP_Xf60928_4a9f-SPW0-DA57.XYC-1.png" alt="XY phase" width="480">
 
 * Stokes parameters of the calibrator (e.g. [SP_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-J0522-3627-SPW1.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/SP_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-J0522-3627-SPW1.pdf)) : Stokes spectra of the polarization calibrator should be determined.
