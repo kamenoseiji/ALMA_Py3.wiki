@@ -53,25 +53,25 @@ The script also generates a PNG file to plot the XY correlation as a function of
 * If ASDM metadata exists in the working directory, delete them.
 * Execute `casa -c PolQA0+.py`
 
-The script exports scans with 'CALIBRATE_POLARIZATION' intent, covert to measurement sets, split to save FULL_RES spectral windows, and concatenate into a single MS. Then, it proceeds bandpass calibration, phase calibration, polarimetry of the calibrator, XY-phase determination, and D-term correction.
+The script exports scans with the specified intent in INTList, covert to measurement sets, split to save FULL_RES spectral windows, and concatenate into a single MS. Then, it proceeds bandpass calibration, phase calibration, polarimetry of the calibrator, XY-phase determination, and D-term correction.
 The results of QA0+ is stored in the session name directory under the working directory. And it also upload the results onto [http://www.alma.cl/~skameno/POL/](http://www.alma.cl/~skameno/POL/).
 Then, check the plots in Session/PDF/ directory:
-* Gain plot (e.g. [Xf60928_4a9f/PDF/GA_Xf60928_4a9f-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/GA_Xf60928_4a9f-SPW0.pdf)) : antenna-based gain solutions toward the polarization calibrator. Check that all antennas show sufficiently high SNR in amplitude and good phase stability. If you find affected antennas (e.g. gain too low, phase too unstable), please flag them out and retry.
+* Gain plot (e.g. [GA_2023.1.01268.S_X10eb7e9_Xb120-SPW1.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/GA_2023.1.01268.S_X10eb7e9_Xb120-SPW1.pdf)) : antenna-based gain solutions toward the polarization calibrator. Check that all antennas show sufficiently high SNR in amplitude and good phase stability. If you find affected antennas (e.g. gain too low, phase too unstable), please flag them out and retry.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-1.png" alt="Gain Amplitude" width="360"><img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_Xf60928_4a9f-SPW0-2.png" alt="Gain Phase" width="360">
 
-* Cross correlation - PA plot (e.g. [Xf60928_4a9f/PDF/Xf60928_4a9f-SPW0-DA57-QUXY.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/Xf60928_4a9f-SPW0-DA57-QUXY.pdf)) : similar to the plot in QA0 but this plot uses the real observed data.
+* Cross correlation - PA plot (e.g. [2023.1.01268.S_X10eb7e9_Xb120-SPW1-CM02-QUXY.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/2023.1.01268.S_X10eb7e9_Xb120-SPW1-CM02-QUXY.pdf)) : similar to the plot in QA0 but this plot uses the real observed data.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/Xf60928_4a9f-SPW0-DA57-QUXY-1.png" alt="XY-PA" width="480">
 
-* XY plot (e.g. [Xf60928_4a9f/PDF/XY_Xf60928_4a9f-REFDA57-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/XY_Xf60928_4a9f-REFDA57-SPW0.pdf)) : XY* cross correlation as a function of U cos 2ψ - Q sin 2ψ. Check the determinant of the intercept.
+* XY plot (e.g. [Xf60928_4a9f/PDF/XY_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-SPW1.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/XY_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-SPW1.pdf)) : XY* cross correlation as a function of U cos 2ψ - Q sin 2ψ. Check the determinant of the intercept.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/XY_Xf60928_4a9f-REFDA57-SPW0-1.png" alt="XY-U cos 2ψ - Q sin 2ψ" width="480">
 
 * D-term spectra (e.g. [Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/D_Xf60928_4a9f-REFDA57-Dspec.pdf)) : check the D-term spectra are well determined. Real and imaginary parts of the D-term spectra should be settled in ±0.1.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/D_Xf60928_4a9f-REFDA57-Dspec-01.png" alt="Dterm spectra" width="480">
 
-* XY phase (e.g. [Xf60928_4a9f/PDF/XYP_Xf60928_4a9f-SPW0-DA57.XYC.npy.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/XYP_Xf60928_4a9f-SPW0-DA57.XYC.npy.pdf)) : the XY phase should be determined and the residuals should be around 0. Presence of some scans with high phase scatter does not matter.
+* XY phase (e.g. [D_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-Dspec.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/D_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-Dspec.pdf)) : the XY phase should be determined and the residuals should be around 0. Presence of some scans with high phase scatter does not matter.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/XYP_Xf60928_4a9f-SPW0-DA57.XYC-1.png" alt="XY phase" width="480">
 
-* Stokes parameters of the calibrator (e.g. [Xf60928_4a9f/PDF/SP_Xf60928_4a9f-REFDA57-J1751+0939-SPW0.pdf](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/PDF/SP_Xf60928_4a9f-REFDA57-J1751+0939-SPW0.pdf)) : Stokes spectra of the polarization calibrator should be determined.
+* Stokes parameters of the calibrator (e.g. [SP_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-J0522-3627-SPW1.pdf](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/PDF/SP_2023.1.01268.S_X10eb7e9_Xb120-REFCM02-J0522-3627-SPW1.pdf)) : Stokes spectra of the polarization calibrator should be determined.
 <img src="https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/SP_Xf60928_4a9f-REFDA57-J1751+0939-SPW0-1.png" alt="Stokes spectra" width="480">
 
-The Stokes parameters are also recorded in Session/LOG/Stokes.Session.SPW.dic file (e.g. [Stokes.Xf60928_4a9f-SPW0.dic](http://www.alma.cl/~skameno/POL/Xf60928_4a9f/LOG/Stokes.Xf60928_4a9f-SPW0.dic)).
+The Stokes parameters are also recorded in a text file (e.g. [Stokes.2023.1.01268.S_X10eb7e9_Xb120-SPW1.txt](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/LOG/Stokes.2023.1.01268.S_X10eb7e9_Xb120-SPW1.txt)) or a dictionary file (e.g. [Stokes.2023.1.01268.S_X10eb7e9_Xb120-SPW1.dic](https://www.alma.cl/~skameno/POL/2023.1.01268.S_X10eb7e9_Xb120/LOG/Stokes.2023.1.01268.S_X10eb7e9_Xb120-SPW1.dic)).
