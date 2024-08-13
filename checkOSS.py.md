@@ -1,6 +1,9 @@
 # Feature
 Parse the ACS log and filter CalibratorCatalog entries.
 
+# Code
+[checkOSS.py](https://github.com/kamenoseiji/ALMA_Py3/blob/main/checkOSS.py)
+
 # Usage
 1. Copy acslog from ape1-gns.osf.alma.cl:/alma/acslogs/logs/APE1/SYSTEM/[YYYY-MM-DD]/log-APE1-[ONLINE SYSTEM VERSION]-YYYY-MM-DD-hh-mm-ss_YYYY-MM-DD-hh-mm-ss.xml.gz
 2. Extract using gzip -d *.gz
