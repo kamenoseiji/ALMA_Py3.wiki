@@ -11,4 +11,4 @@ e.g. checkOSS.py -a Array8-ACA -t log-APE1-ONLINE-CYCLE10-B-34-2024-04-17-05-00-
 ```
 
 # Outputs
-Entries filtered by the array name and the keyword 'CalibratorCatalog'
+Entries filtered by the array name and the keyword 'CalibratorCatalog', [for example](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Examples/checkOSS.result).
