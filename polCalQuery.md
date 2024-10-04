@@ -21,6 +21,7 @@ Rscript polCalQuery.R -s[startTime] -r[RA] -d[duration] -b[band] -t[thresh] -#[f
 # Outputs
 - CalQU.data : records candidate polarization calibrators ordered by Score, for example:
 
+
     Source      Score   I      P      EVPA  UC_L   UC_H   UC_0   QC_0
     J0423-0120  0.358  4.602  0.244  -78.9 -0.124  0.234   3.77   5.07
     J0510+1800  0.115  1.110  0.116  -65.3 -0.006  0.109   3.31   5.19
@@ -28,7 +29,7 @@ Rscript polCalQuery.R -s[startTime] -r[RA] -d[duration] -b[band] -t[thresh] -#[f
     J0522-3627  0.006  3.315  0.109   83.8  0.043  0.100   3.20   4.58
     J0521+1638  0.004  1.415  0.079  -47.5  0.035  0.079   3.20   5.00
     J0725-0054  0.003  2.401  0.102  -59.4 -0.074 -0.042   5.19   3.20
-    J0747-3310  0.001  0.743  0.071   24.6  0.059  0.070   5.19   3.20
+
 
 ##
     Src : source name
