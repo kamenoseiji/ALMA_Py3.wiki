@@ -2,26 +2,20 @@
 Produce cross power spectra (amplitude and phase as functions of frequency) in all baselines.
 
 # Usage
-Prepare a running script (e.g. checkXspecExec.py) that describes for example:
+```
+casa -c ~/ALMA_Py3/checkXspec.py [options]
 
-    SCR_DIR = '/home/skameno/ALMA_Py3/'   # Path to the directory where you deployed git clone
-    wd = './'                            # Path where the MS file exists
-    startTime = '2018-11-13T00:07:14'    # if omitted, start time is set to the beginning of the scan
-    integTime = 20                       # in [sec]. if omitted, whole scan will be integrated
-    spwList  = [7,9]                     # List of spectral windows to plot
-    BPscan = 4                           # scan number
-    prefix = 'uid___A002_Xd51939_X1384'  # prefix of the MS file
-    execfile(SCR_DIR + 'checkXspec.py')  # execution command
-
-Parameters of startTime and integTime can be omitted. Additional parameters are
-* refant : list of antenna numbers to be used (e.g. [0,1,3,4,5]).
-* plotMax : maximum amplitude in the plot
-* chBunch : channel binning factor
-
-then, run with a command:
-
-    casa -c checkXspecExec.py
+Options:
+  -h, --help    show this help message and exit
+  -u prefix     EB UID   e.g. uid___A002_X10dadb6_X18e6
+  -b chBunch    Channel binning  e.g. 2
+  -c scanID     Scan ID  e.g. 2
+  -s spwList    SPW List e.g. 0,1,2,3
+  -S startTime  Start time e.g. 2020-03-03T14:11:25
+  -i integTime  Integration [s] e.g. 60
+  -M plotMax    Max amplitude to plot
+```
 
 # Outputs
 * PNG files of cross power spectra 
-![Cross power spectra of all baselines](https://github.com/kamenoseiji/ALMA_SV/wiki/BP_uid___A002_Xd51939_X1384_Scan4_SPW7.png)
+![Cross power spectra of all baselines](PDF/PS_uid___A002_X1214b55_X18b9_Scan3_SPW5-1.png)
