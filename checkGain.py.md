@@ -2,19 +2,24 @@
 Generate antenna-based gain solutions of bandpass and phase-cal scans.
 
 # Usage
-Prepare a running script (e.g. checkGainExec.py) that describes for example:
+```
+Usage: checkGain.py [options]
 
-    SCR_DIR = '/users/skameno/ALMA_Py3/'
-    wd = './'
-    antFlag = ['CM04']           # Bad antennas to flag out 
-    scanList = [6,8,10,12,14]    # scan numbers
-    prefix = 'uid___A002_Xf624a9_X582'
-    spw = 16
-    exec(open(SCR_DIR + 'checkGain.py').read())
-
-then, run casa -c checkGainExec.py
-Note that reference antenna is automatically selected if omitted. You can specify as refant = 'CM02'.
+Options:
+  -h, --help    show this help message and exit
+  -u prefix     EB UID   e.g. uid___A002_X10dadb6_X18e6
+  -a antFlag    Antennas to flag e.g. DA41,DV08
+  -b BPprefix   Bandpass uid and scan to apply e.g. uid___A002_X10dadb6_X18e63
+  -c scanList   Scan ID  e.g. 3,5,7
+  -s spw        SPW e.g. 26
+  -p plotAnt    Antennas to plot
+  -t timeBunch  Time average
+  -T threshold  SNR threshold to flag
+  -P            Plot PDF
+  -R refant     Reference antenna e.g. DA42
+```
 
 # Outputs
-* Gain plots (amplitude and phase) in [PDF](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_uid___A002_Xf624a9_X582-SPW16.pdf).
-![Amplitude](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_uid___A002_Xf624a9_X582-SPW16-1.png) ![Phase](https://github.com/kamenoseiji/ALMA_Py3/blob/main/Figures/GA_uid___A002_Xf624a9_X582-SPW16-2.png)
+* Gain plots (amplitude and phase) in [PDF](PDF/GA_uid___A002_X1214b55_X18b9-SPW16.pdf)
+![Amplitude](PDF/GA_uid___A002_X1214b55_X18b9-SPW16-1.png) ![Phase](PDF/GA_uid___A002_X1214b55_X18b9-SPW16-2.png)
+
