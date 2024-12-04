@@ -23,4 +23,4 @@ Options:
 
 # Outputs
 - PDF file, with -P option (e.g. [BP_uid___A002_X1214b55_X18b9_REFDA45_Scan3.pdf](PDF/BP_uid___A002_X1214b55_X18b9_REFDA45_Scan3.pdf) )
-  [DA41 Bandpass](PDF/BP_uid___A002_X1214b55_X18b9_REFDA45_Scan3-02.png)
+  ![DA41 Bandpass](PDF/BP_uid___A002_X1214b55_X18b9_REFDA45_Scan3-02.png)
